@@ -1,0 +1,27 @@
+
+modLoader="javafml"
+loaderVersion="[61,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="pixelminer"
+version="1.0.0"
+displayName="Pixel Miner"
+authors="PixelMiner Team"
+description='''
+Разбивай блоки на пиксели и становись маленьким!
+'''
+
+[[dependencies.pixelminer]]
+modId="forge"
+mandatory=true
+versionRange="[61.2.1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.pixelminer]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.11,1.22)"
+ordering="NONE"
+side="BOTH"
