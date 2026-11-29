@@ -1,0 +1,13 @@
+
+package com.pixelminer;
+
+import net.minecraftforge.fml.common.Mod;
+import net.minecraftforge.fml.javafmlmod.FMLJavaModLoadingContext;
+
+@Mod("pixelminer")
+public class PixelMiner {
+
+    public PixelMiner(FMLJavaModLoadingContext context) {
+        System.out.println("Pixel Miner loaded!");
+    }
+}
